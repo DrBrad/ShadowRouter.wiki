@@ -12,3 +12,18 @@ Here is an example of a node in which it is labeled as insecure due to the fact 
     SECURE: false
 }
 ```
+
+When nodes are sent or received through the DHT they should be sent as a byte array in this manor.
+IPv4 will be:
+```
++-------------+-----------+-------------+---------------------+
+| 20 byte UID | 4 byte IP | 2 byte PORT | 294 byte PUBLIC_KEY |
++-------------+-----------+-------------+---------------------+
+```
+
+IPv6 will be:
+```
++-------------+------------+-------------+---------------------+
+| 20 byte UID | 16 byte IP | 2 byte PORT | 294 byte PUBLIC_KEY |
++-------------+------------+-------------+---------------------+
+```
