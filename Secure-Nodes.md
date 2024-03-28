@@ -9,4 +9,4 @@ Here is an example of a node in which it is labeled as insecure due to the fact 
     PORT: 6050,
     PUBLIC_KEY: BYTE-ARRAY(RSA),
     SECURE: false
-}```
+}`
