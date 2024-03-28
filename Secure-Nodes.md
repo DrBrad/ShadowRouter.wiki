@@ -20,6 +20,7 @@ IPv4 will be:
 | 20 byte UID | 4 byte IP | 2 byte PORT | 294 byte PUBLIC_KEY |
 +-------------+-----------+-------------+---------------------+
 ```
+- Should use variable key: `nodes`
 
 IPv6 will be:
 ```
@@ -27,3 +28,4 @@ IPv6 will be:
 | 20 byte UID | 16 byte IP | 2 byte PORT | 294 byte PUBLIC_KEY |
 +-------------+------------+-------------+---------------------+
 ```
+- Should use variable key: `nodes6`
