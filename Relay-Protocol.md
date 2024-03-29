@@ -10,3 +10,15 @@ The header is a constant which is `SR`.
 You then should proceed with a [Handshake](https://github.com/DrBrad/ShadowRouter/wiki/Relay-Handshake).
 
 At this point the server should send the header above, and a server [Handshake](https://github.com/DrBrad/ShadowRouter/wiki/Relay-Handshake).
+
+The Encryption currently only supports `AES/CTR/NoPadding` `256`. All messages after the handshake should be encrypted. We will create the secret using a `SHA-256` of the Diffie Helmen generated secret.
+
+The user will now send a [Command](https://github.com/DrBrad/ShadowRouter/wiki/Relay-Command).
+Once the server has finished the command it will send the client one of the following bytes.
+
+| Method | Values |
+| ------------- | ------------- |
+| CONNECTED | 0x00 |
+| ERROR | 0x01 |
+
+Now the relay will start relaying all data from the client to the requested server.
