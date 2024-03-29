@@ -35,7 +35,7 @@ The `ip` is a packed, 4 bytes for IPv4 and 16 bytes for IPv6 with an additional 
 	r:{
 		id: UID IN BYTES
 		k: PUBLIC_KEY IN BYTES
-		port: RELAY_PORT - 4 BYTES
+		port: RELAY_PORT - 2 BYTES
 	}
 	ip: REQUESTERS_ADDRESS IN BYTES
 }
