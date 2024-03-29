@@ -7,7 +7,7 @@ Here is an example of a node in which it is labeled as insecure due to the fact 
 {
     UID: e5af59 62ac326caa14e4fc8f12738f89bce65b af,
     ADDRESS: 127.0.0.1,
-    PORT: 6050,
+    PORT: 6050, //DHT PORT (NOT RELAY)
     PUBLIC_KEY: BYTE-ARRAY(RSA),
     SECURE: false
 }
