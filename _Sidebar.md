@@ -7,5 +7,4 @@
     - [[Get Port|DHT-GetPort]]
   - [[Relay Protocol|Relay-Protocol]]
     - [[Handshake|Relay-Handshake]]
-    - [[Encryption|Relay-Encryption]]
     - [[Commands|Relay-Commands]]
