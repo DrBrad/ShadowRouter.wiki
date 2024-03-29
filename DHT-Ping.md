@@ -23,8 +23,9 @@ The `y`, `q`, `t` is all described within the [DHT Protocol](https://github.com/
 
 Response
 -----
-The `y`, `r`, `t` is all described within the [DHT Protocol](https://github.com/DrBrad/ShadowRouter/wiki/DHT-Protocol)
-The node encoding is described in [Secure Node]()
+The `y`, `r`, `t` is all described within the [DHT Protocol](https://github.com/DrBrad/ShadowRouter/wiki/DHT-Protocol),
+and the node encoding is described in [Secure Nodes](https://github.com/DrBrad/ShadowRouter/wiki/Secure-Nodes).
+The `ip` is a packed, 4 bytes for IPv4 and 16 bytes for IPv6 with an additional 2 bytes for port.
 
 ```
 {
@@ -36,6 +37,6 @@ The node encoding is described in [Secure Node]()
 		k: PUBLIC_KEY IN BYTES
 		nodes: UP TO 20 NODES IN BYTES - DESCRIBED IN SecureNode page
 	}
-	ip: REQUESTERS_IP IN BYTES
+	ip: REQUESTERS_ADDRESS IN BYTES
 }
 ```
