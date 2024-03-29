@@ -35,7 +35,7 @@ The `ip` is a packed, 4 bytes for IPv4 and 16 bytes for IPv6 with an additional 
 	r:{
 		id: UID IN BYTES
 		k: PUBLIC_KEY IN BYTES
-		nodes: NODES PACKED IN BYTES (PACKING DEFINED IN SECURE-Nodes)
+		nodes: NODES PACKED IN BYTES (PACKING DEFINED IN SECURE-NODES)
 	}
 	ip: REQUESTERS_ADDRESS IN BYTES
 }
