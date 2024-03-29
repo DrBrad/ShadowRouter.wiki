@@ -3,12 +3,12 @@ Their are a couple different command options. You must first send the command by
 Resolve Port
 -----
 Command Byte `0x00` followed by the [Address](https://github.com/DrBrad/ShadowRouter/wiki/Relay-Commands#address)
-The server should then do a DHT GET_PORT request to get the port and connect to the node.
+The server should then do a DHT get_port request to get the port and connect to the node.
 
 Relay
 -----
 Command Byte `0x01` followed by the [Address](https://github.com/DrBrad/ShadowRouter/wiki/Relay-Commands#address)
-The server should then do a DHT GET_PORT request to get the port and connect to the node.
+The server should then do a DHT get_port request to get the port and connect to the node.
 
 Address
 -----
