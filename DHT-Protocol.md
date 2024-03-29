@@ -1,4 +1,4 @@
-The DHT Protocol uses UDP Kademlia similar to BitTorrent, however we have added some changes to stop various attack methods. These changes are adding PUBLIC_KEY to all messages along with a signature.
+The DHT Protocol uses UDP Kademlia similar to BitTorrent, however we have added some changes to stop various attack methods. These changes are adding PUBLIC_KEY to all messages along with a signature. All messages should be sent and received as Bencode.
 
 Example
 -----
