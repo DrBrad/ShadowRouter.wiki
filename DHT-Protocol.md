@@ -30,6 +30,6 @@ All request and response messages should contain the following, which is inside 
 The `y` key defines the message type. These are the allowed methods:
 | Method | Values | Inner Key |
 | ------------- | ------------- | ------------- |
-| REQUEST | q  | a |
-| RESPONSE | r  | r |
-| ERROR | e  | e |
+| REQUEST | q | a |
+| RESPONSE | r | r |
+| ERROR | e | e |
