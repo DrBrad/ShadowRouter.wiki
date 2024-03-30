@@ -13,7 +13,7 @@ At this point the server should send the header above, and a server [Handshake](
 
 The Encryption currently only supports `AES/CTR/NoPadding` `256`. All messages after the handshake should be encrypted. We will create the secret using a `SHA-256` of the Diffie Helmen generated secret.
 
-The user will now send a [Command](https://github.com/DrBrad/ShadowRouter/wiki/Relay-Command).
+The user will now send a [Command](https://github.com/DrBrad/ShadowRouter/wiki/Relay-Commands).
 Once the server has finished the command it will send the client one of the following bytes.
 
 | Method | Values |
