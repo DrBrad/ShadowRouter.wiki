@@ -1,5 +1,8 @@
 The DHT Protocol uses UDP Kademlia similar to BitTorrent, however we have added some changes to stop various attack methods. These changes are adding PUBLIC_KEY to all messages along with a signature. All messages should be sent and received as Bencode.
 
+> [!NOTE]
+> Error Messages will not contain `id` (UID), `k` (Public-Key), or `s` (Signature)
+
 Example
 -----
 The PUBLIC_KEY is within the inner object of the message at the same level as the UID using the key `k`.
